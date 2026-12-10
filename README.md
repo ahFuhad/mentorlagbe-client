@@ -1,36 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MentorLagbe — Frontend
 
-## Getting Started
+**Smart Tuition & Mentorship Platform**
 
-First, run the development server:
+MentorLagbe is a web-based platform that connects students with tutors. Students can browse tuition opportunities, apply for suitable tuition posts, manage applications, and upgrade their accounts. Tutors can publish tuition posts, manage applicants, and track their activities. Administrators manage users, tuition posts, and transactions.
+
+## Live Website
+
+- **Frontend:** Add your deployed frontend URL here.
+- **Backend API:** Add your deployed backend API URL here.
+
+## Technologies Used
+
+- Next.js (App Router)
+- React
+- TypeScript
+- CSS
+- Better Auth
+- JWT Authentication
+- Stripe Checkout
+- ImgBB Image Hosting
+- React Hot Toast (notifications)
+
+## Main Features
+
+### Public Features
+- Responsive landing page.
+- Browse available tuition opportunities.
+- Server-side tuition search.
+- Filter tuition posts by subject, class, and teaching mode.
+- View tuition details.
+- Pricing plans and subscription options.
+- Student and tutor registration.
+- Email/password authentication.
+- Google authentication.
+
+### Student Dashboard
+- Student dashboard overview.
+- Browse and apply for tuition opportunities.
+- Manage submitted applications.
+- Cancel pending applications.
+- Bookmark tuition posts.
+- Upload and update profile photos.
+- Upgrade to a Pro subscription.
+
+### Tutor Dashboard
+- Tutor dashboard overview.
+- Create, edit, and manage tuition posts.
+- Upload tuition images.
+- Manage tuition applicants.
+- Accept or reject applications.
+- Track tuition activities.
+- Upgrade to a Pro subscription.
+
+### Admin Dashboard
+- View platform statistics.
+- Manage registered users and roles.
+- Approve or reject tuition posts.
+- Manage platform transactions.
+
+### Additional Features
+- Role-based dashboard navigation.
+- Protected dashboard routes.
+- Authentication persistence after page reload.
+- Stripe payment integration.
+- Payment success and failure handling.
+- Toast notifications and loading states.
+- Responsive user interface.
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_FRONTEND_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd mentorlagbe-client
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env.local` file in the project root:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:5000
+NEXT_PUBLIC_IMGBB_API_KEY=your_imgbb_api_key
+```
+
+Replace the example values with your actual configuration.
+
+### 5. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the production application |
+| `npm run start` | Start the production server |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## Backend Repository
 
-To learn more about Next.js, take a look at the following resources:
+The frontend communicates with the MentorLagbe Express.js backend, which handles authentication, database operations, tuition management, applications, and payment processing.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Backend Repository:** Add your backend GitHub repository URL here.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Purpose
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MentorLagbe aims to make finding tuition opportunities and connecting students with tutors easier through a centralized, role-based platform.

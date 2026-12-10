@@ -1,6 +1,6 @@
 {
   "name": "mentorlagbe-client",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,9 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "better-auth": "^1.7.26",
+    "lucide-react": "^0.468.0",
     "next": "16.4.6",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "sonner": "^2.0.8"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
